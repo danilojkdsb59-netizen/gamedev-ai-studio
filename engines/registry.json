@@ -1,0 +1,7 @@
+{
+  "engines": [
+    { "id": "godot", "name": "Godot", "agentTarget": 12, "skillTarget": 28 },
+    { "id": "unity", "name": "Unity", "agentTarget": 12, "skillTarget": 28 },
+    { "id": "unreal", "name": "Unreal Engine", "agentTarget": 12, "skillTarget": 28 }
+  ]
+}
