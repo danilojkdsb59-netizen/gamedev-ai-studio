@@ -1,0 +1,89 @@
+# Skill catalog
+
+## Godot 2D/3D
+- `project-architecture` — Project architecture and scene organization
+- `gdscript-engineering` — GDScript engineering and typed APIs
+- `csharp-godot` — C# workflows in Godot
+- `2d-sprite-art` — Sprite sheets, pixel art and 2D asset pipelines
+- `2d-animation` — AnimationPlayer, AnimatedSprite2D and 2D rigs
+- `2d-physics` — 2D physics, collision layers and character controllers
+- `3d-model-pipeline` — Importing and configuring 3D models and materials
+- `3d-animation-rigging` — Skeleton3D, skinning, retargeting and animation
+- `shaders-rendering` — CanvasItem and Spatial shaders, rendering
+- `gameplay-systems` — Reusable gameplay systems and state machines
+- `ai-navigation` — NavigationServer, pathfinding and enemy behavior
+- `ui-ux` — Control nodes, responsive UI and accessibility
+- `level-design` — TileMaps, procedural levels and scene composition
+- `audio-design` — Audio buses, spatial audio and mixing
+- `vfx-particles` — GPUParticles, CPUParticles and visual effects
+- `networking` — MultiplayerAPI, authority and replication
+- `save-load` — Save data, resources and migration
+- `tools-editor` — EditorPlugins, @tool scripts and custom inspectors
+- `profiling-optimization` — Profiler, frame time, memory and draw calls
+- `debugging-testing` — Debugger, GUT-style tests and reproduction
+- `export-builds` — Export presets, platforms and release builds
+- `accessibility` — Input remapping, subtitles and accessibility
+- `procedural-generation` — Procedural worlds, content and deterministic seeds
+- `camera-controls` — 2D/3D cameras, smoothing and cinematic framing
+- `input-controls` — InputMap, devices and rebinding
+- `asset-import` — Import settings, formats and asset validation
+- `performance-mobile` — Mobile rendering, budgets and thermal constraints
+- `release-qa` — Release checklists, regression and packaging
+## Unity
+- `project-architecture` — Assembly definitions, packages and scalable project structure
+- `csharp-engineering` — Modern C#, components, events and memory-safe patterns
+- `2d-sprite-art` — Sprite import, atlases, slicing and pixel-perfect workflows
+- `2d-animation` — Animator, 2D Animation package and rig workflows
+- `2d-physics` — Rigidbody2D, colliders, joints and physics tuning
+- `3d-asset-pipeline` — Model import, prefabs, materials and asset validation
+- `3d-animation-rigging` — Mecanim, Avatar Masks, Animation Rigging and retargeting
+- `urp-rendering` — URP renderer features, lighting and render settings
+- `hdrp-rendering` — HDRP quality, lighting and high-end rendering
+- `shader-graph` — Shader Graph, HLSL integration and shader debugging
+- `vfx-graph-particles` — VFX Graph, Particle System and effect budgets
+- `gameplay-systems` — Gameplay architecture, ScriptableObjects and state machines
+- `ai-navigation` — NavMesh, behavior trees and enemy AI
+- `ui-ux` — UI Toolkit, uGUI, responsive layouts and accessibility
+- `level-design` — Scene composition, prefabs, terrain and streaming
+- `audio-mixer` — Audio Mixer, snapshots, spatial audio and mixing
+- `netcode-multiplayer` — Netcode for GameObjects, authority and synchronization
+- `save-load` — Serialization, persistence and data versioning
+- `editor-tools` — Custom inspectors, editor windows and build automation
+- `profiling-optimization` — Profiler, Frame Debugger, memory and batching
+- `debugging-testing` — Test Framework, logs, reproduction and regression
+- `build-release` — Build profiles, platform settings and release pipelines
+- `mobile-optimization` — Mobile GPU, memory, input and thermal budgets
+- `procedural-generation` — Procedural meshes, worlds and deterministic generation
+- `camera-cinematics` — Cinemachine, Timeline and camera systems
+- `input-system` — Input System, rebinding and device support
+- `addressables-content` — Addressables, asset bundles and content delivery
+- `qa-accessibility` — QA plans, accessibility and release validation
+## Unreal Engine
+- `project-architecture` — Modules, plugins, gameplay framework and project structure
+- `cpp-engineering` — Unreal C++, UObject lifecycle, reflection and coding standards
+- `blueprints` — Blueprint architecture, interfaces, components and debugging
+- `2d-paper2d` — 2D sprites, flipbooks and Paper2D workflows
+- `2d-animation` — 2D animation state and sprite pipeline
+- `3d-asset-pipeline` — FBX, Nanite suitability, materials and asset validation
+- `character-rigging` — Skeletons, Control Rig, IK and retargeting
+- `animation-blueprints` — Animation Blueprints, state machines and motion matching
+- `materials-shaders` — Material Editor, HLSL custom nodes and shader optimization
+- `niagara-vfx` — Niagara systems, emitters and scalability
+- `gameplay-ability` — Gameplay Ability System, attributes and effects
+- `ai-behavior` — AIController, Behavior Trees, EQS and perception
+- `ui-umg` — UMG, CommonUI, responsive HUD and accessibility
+- `level-worldbuilding` — World Partition, landscape, PCG and level design
+- `lighting-rendering` — Lumen, Nanite, shadows and rendering tradeoffs
+- `audio-meta-sounds` — MetaSounds, attenuation, concurrency and mixing
+- `network-replication` — Replication, RPCs, relevancy and multiplayer authority
+- `save-game` — SaveGame, serialization and versioning
+- `editor-tools` — Editor Utility Widgets, Python and custom tooling
+- `profiling-optimization` — Unreal Insights, stat commands, memory and GPU profiling
+- `debugging-automation` — Automation tests, logs, crash triage and regression
+- `build-cook-package` — BuildGraph, cooking, packaging and deployment
+- `vehicle-physics` — Chaos Vehicles, constraints and physical interactions
+- `cinematics-sequencer` — Sequencer, cameras and cinematic pipelines
+- `input-enhanced` — Enhanced Input, mapping contexts and rebinding
+- `procedural-content` — PCG framework and procedural runtime content
+- `platform-optimization` — Scalability, platform budgets and hardware tiers
+- `release-qa` — Certification, QA matrices and release readiness

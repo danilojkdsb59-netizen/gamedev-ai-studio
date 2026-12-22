@@ -1,0 +1,12 @@
+{
+  "id": "new-skill-id",
+  "engine": "godot",
+  "name": "New Skill",
+  "description": "Describe the capability.",
+  "tags": [
+    "general"
+  ],
+  "version": "0.1.0",
+  "status": "proposed",
+  "sourceUrls": []
+}

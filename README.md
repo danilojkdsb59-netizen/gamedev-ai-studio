@@ -1,45 +1,47 @@
 # GameDev AI Studio
 
-A modular multi-engine AI-assisted game development workspace for **Godot, Unity, and Unreal Engine**.
+A modular multi-engine game-development agent system for Godot, Unity and Unreal Engine.
 
-## Current repository bootstrap
+**Initial catalog:** 84 engine-specific skills, 36 specialized agents, one central router and an extensible Skill Factory.
 
-This repository is being initialized from the GameDev AI Studio starter package. The complete starter archive contains:
+> This repository is a development framework, not an autonomous guarantee of finished games. Agents must inspect project files, use available tools, run checks and report evidence. Engine execution requires the corresponding editor/CLI installed on the user's machine.
 
-- 84 engine-specific skills (28 per engine)
-- 36 agent profiles (12 per engine)
-- Central task router with dry-run planning
-- Skill Factory lifecycle and templates
-- Shared contracts, documentation, tests, and GitHub Actions CI
+## Goals
+- Full game-development lifecycle: concept, design, art pipeline, sprites, 2D/3D animation, programming, audio, levels, QA, optimization and release.
+- Engine-aware routing with project/version detection.
+- Skills as versioned, testable Markdown modules with metadata.
+- Agent profiles with clear responsibilities and deliverables.
+- Dynamic skill creation with duplicate detection, validation and human approval.
+- Safe-by-default file operations and auditable changes.
 
-> The starter archive was prepared separately. The first repository commit is a bootstrap; the full archive contents still need to be imported.
+## Engines
+- Godot 2D/3D
+- Unity
+- Unreal Engine
 
-## Intended architecture
-
-- `engines/godot`, `engines/unity`, `engines/unreal`: isolated engine skills and agent profiles.
-- `src/router`: deterministic routing and task planning.
-- `skill-factory`: templates and validation workflow for proposing new skills.
-- `shared`: common contracts and utilities.
-
-## Development
-
-Requirements: Node.js 20+ and npm.
+## Quick start
+Requirements: Node.js 20+ (or Bun 1.1+).
 
 ```bash
 npm install
-npm run typecheck
+cp .env.example .env
+npm run dev -- "Create a third-person prototype with an inventory and save system"
 npm test
 ```
 
-The router currently produces plans only. It does not autonomously modify projects or invoke engine editors. Operations that modify files, install packages, or execute external commands must require explicit approval.
+The starter CLI plans and routes tasks locally. Connect an LLM provider using the adapter interface before expecting natural-language generation. Engine-specific execution adapters are intentionally explicit and must be configured with installed engine paths.
 
-## Safety and scope
+## Repository map
+- `src/router`: intent analysis, engine selection, planning, dispatch and validation.
+- `engines/*/skills`: 28 skills per engine.
+- `engines/*/agents`: 12 agent profiles per engine.
+- `skill-factory`: create, lint, deduplicate and register new skills.
+- `shared`: cross-engine workflows and standards.
+- `docs`: architecture, safety and contribution guides.
+- `tests`: automated tests.
 
-- Never claim a task is complete without verifying the resulting files and tests.
-- Inspect an existing project before proposing changes.
-- Avoid duplicate systems and destructive edits.
-- Treat generated skills as proposals until reviewed and approved.
+## Safety
+The system defaults to dry-run. It must not delete files, install packages, run arbitrary shell commands, publish builds, push Git commits or overwrite project assets without explicit approval. Secrets belong in environment variables and must never be committed.
 
-## License
-
-MIT.
+## Status
+Foundation scaffold. Treat a task as complete only when its acceptance criteria have been checked and evidence is recorded in the run report.
